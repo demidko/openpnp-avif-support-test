@@ -16,6 +16,7 @@ plugins {
 dependencies {
   implementation("org.springframework.boot:spring-boot-starter-web")
   implementation("org.jetbrains.kotlin:kotlin-reflect")
+  implementation("org.bytedeco:opencv-platform:4.11.0-1.5.12")
   // for schema.sql auto initialization:
   //  implementation("org.springframework.boot:spring-boot-starter-jdbc")
   testImplementation("io.mockk:mockk:1.14.7")
